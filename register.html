@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="https://logodix.com/logo/2010918.png" type="image/x-icon">
+
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="registerForm">
+        <form action="">
+            <label for="Username">Username: <sup style="color: red;">*</sup></label>
+            <input type="text" placeholder="Enter Username" required minlength="8" maxlength="12"> <br><br>
+            <label for="Password">Password: <sup style="color: red;">*</sup></label>
+            <input type="password" placeholder="Enter Passwor" required pattern="[A-Z,a-z,0-9]{8,15}"> <br><br>
+
+
+            <label for="Mobile Number">Mobile Number: <sup style="color: red;">*</sup></label>
+            <input type="tel" placeholder="Enter Mobile Number" required mpattern="[0-9]{10,10}"> <br><br>
+
+            <button type="submit">Register</button>
+
+        </form>
+    </div>
+</body>
+
+</html>
